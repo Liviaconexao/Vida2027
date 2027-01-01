@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*privado*.json
+*resultados-anteriores*.json
+.DS_Store
+node_modules/
+.vercel/
